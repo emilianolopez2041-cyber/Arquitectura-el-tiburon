@@ -1,0 +1,7 @@
+# Compile of _and.v was successful.
+vsim work._and
+# vsim work._and 
+# Start time: 14:57:58 on Aug 18,2025
+# Loading work._and
+# End time: 14:58:17 on Aug 18,2025, Elapsed time: 0:00:19
+# Errors: 0, Warnings: 5

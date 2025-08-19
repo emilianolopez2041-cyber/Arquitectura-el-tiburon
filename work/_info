@@ -1,0 +1,35 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+v_and
+!s110 1755550638
+!i10b 1
+!s100 M5TAN^<k4[YhNLcoWI2Xl3
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+I70kih@UO[mj<@9oc5ZEfK3
+VDg1SIo80bB@j0V0VzS_@n1
+dC:/Users/emaam/Desktop/Arquitectura de computadoras/Proyecto1
+w1755550622
+8C:\Users\emaam\Desktop\Arquitectura de computadoras\Proyecto1\_and.v
+FC:\Users\emaam\Desktop\Arquitectura de computadoras\Proyecto1\_and.v
+!i122 0
+L0 3 9
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1755550638.000000
+!s107 C:\Users\emaam\Desktop\Arquitectura de computadoras\Proyecto1\_and.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\emaam\Desktop\Arquitectura de computadoras\Proyecto1\_and.v|
+!i113 1
+o-work work
+tCvgOpt 0
+n@_and
